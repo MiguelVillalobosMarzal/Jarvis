@@ -2,3 +2,7 @@ venv/
 __pycache__/
 *.pyc
 .env
+# Archivos temporales que crea Word mientras el documento está abierto
+~$*
+# Datos personales de Jarvis (memoria, notas, registro, muestras de voz): no se suben
+datos/

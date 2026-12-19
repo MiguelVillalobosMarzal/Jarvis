@@ -1,5 +1,7 @@
-requests
-faster-whisper
-sounddevice
-numpy
-soundfile
+requests==2.34.2
+faster-whisper==1.2.1
+sounddevice==0.5.5
+numpy==2.5.1
+soundfile==0.14.0
+openwakeword==0.6.0
+edge-tts==7.4.2
